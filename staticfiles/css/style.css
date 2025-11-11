@@ -1,0 +1,53 @@
+/* business_website/main/static/css/style.css */
+
+/* Body Styling */
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Navbar Styling */
+.navbar {
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #f8f9fa !important;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Footer Styling */
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+
+/* Home Page Enhancements */
+section {
+  scroll-margin-top: 80px;
+}
+
+.display-4 {
+  font-size: 2.5rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease-in-out;
+}
+
+.btn-lg {
+  border-radius: 30px;
+  padding: 10px 30px;
+}

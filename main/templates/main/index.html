@@ -1,0 +1,99 @@
+{% extends 'main/base.html' %}
+{% block title %}Welcome to MyBusiness{% endblock %}
+{% block content %}
+
+<!-- ===================== Hero Section ===================== -->
+<section class="text-center py-5 bg-light rounded-3 shadow-sm">
+  <div class="container">
+    <h1 class="fw-bold display-5 mb-3 text-primary">Welcome to MyBusiness</h1>
+    <p class="lead mb-4">We design and build websites, apps, and solutions that help your business grow.</p>
+    <a href="{% url 'services' %}" class="btn btn-primary btn-lg px-4">Our Services</a>
+    <a href="{% url 'contact' %}" class="btn btn-outline-dark btn-lg px-4 ms-2">Get in Touch</a>
+  </div>
+</section>
+
+<!-- ===================== About Preview ===================== -->
+<section class="container text-center py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <h2 class="fw-bold mb-3">About Us</h2>
+      <p class="lead">
+        We’re a passionate tech company delivering creative solutions for businesses.
+        Our goal is to turn your ideas into digital products that scale.
+      </p>
+      <a href="{% url 'about' %}" class="btn btn-outline-primary mt-3">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Services Overview ===================== -->
+<section class="bg-white py-5 border-top border-bottom">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5">Our Core Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 text-center p-4">
+          <div class="display-4 text-primary mb-3">💻</div>
+          <h5 class="fw-bold">Web Development</h5>
+          <p>Build modern, fast, and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Django.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 text-center p-4">
+          <div class="display-4 text-primary mb-3">📱</div>
+          <h5 class="fw-bold">App Design</h5>
+          <p>Clean, functional, and mobile-friendly UI/UX designs that attract and retain users.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 text-center p-4">
+          <div class="display-4 text-primary mb-3">🚀</div>
+          <h5 class="fw-bold">SEO & Marketing</h5>
+          <p>Boost your business visibility and reach your target audience effectively online.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Why Choose Us ===================== -->
+<section class="container py-5 text-center">
+  <h2 class="fw-bold mb-4">Why Choose Us?</h2>
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="p-3">
+        <h3>⭐</h3>
+        <p class="fw-semibold">Quality Work</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="p-3">
+        <h3>⚡</h3>
+        <p class="fw-semibold">Fast Delivery</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="p-3">
+        <h3>💬</h3>
+        <p class="fw-semibold">Friendly Support</p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="p-3">
+        <h3>🔒</h3>
+        <p class="fw-semibold">Secure Solutions</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA Section ===================== -->
+<section class="py-5 bg-primary text-white text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Let’s Build Something Great Together</h2>
+    <p class="lead">Ready to start your project? Reach out to us today!</p>
+    <a href="{% url 'contact' %}" class="btn btn-light btn-lg px-4 mt-2">Contact Us</a>
+  </div>
+</section>
+
+{% endblock %}

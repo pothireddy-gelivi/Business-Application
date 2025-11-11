@@ -1,0 +1,36 @@
+{% extends 'main/base.html' %}
+{% block title %}Portfolio - MyBusiness{% endblock %}
+{% block content %}
+<div class="py-5 text-center">
+  <h2 class="fw-bold mb-4">Our Recent Projects</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 1">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">E-Commerce Website</h5>
+          <p class="card-text">A responsive shopping platform built with Django and Bootstrap.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 2">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Portfolio Website</h5>
+          <p class="card-text">A personal portfolio site with custom animations and contact integration.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 3">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Company Dashboard</h5>
+          <p class="card-text">Admin analytics dashboard built using Django and Chart.js.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
